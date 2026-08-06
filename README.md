@@ -1,6 +1,6 @@
 # hello-world
 
-Wellcome to my first repository! 👋
+Welcome to my first repository! 👋
 
 This repo is where I'm learning the GitHub pull request workflow.
 
